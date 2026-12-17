@@ -35,3 +35,7 @@ Index de dépôts publics utiles, avec notes d'usage. On ne copie pas les gros d
 3. Avant de copier un dépôt public en privé : vérifier la licence, la taille et l'activité récente, et demander l'accord de Calvin.
 4. Ne jamais réserver, payer, envoyer, supprimer ou archiver sans l'accord explicite de Calvin.
 5. Mettre à jour cet index à chaque ajout, avec date et raison.
+
+## Basculer de compte
+Si Calvin change de compte Muse ou d'agent, le nouvel agent suit la procédure Notion « Basculer de compte Muse sans tout réinstaller » : https://app.notion.com/p/439a69abc1e581e3a27cf5e651d46583
+Les connecteurs sont liés au compte et ne se transfèrent pas automatiquement : les reconnecter une fois, dans l'ordre de la checklist, puis recréer les routines à l'identique. Consignes, compétences et contexte vivent dans Notion et dans les 5 dépôts privés de Calvin, donc aucun reparamétrage manuel.
